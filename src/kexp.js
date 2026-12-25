@@ -156,10 +156,10 @@ async function sendElf(name, payload, p, chain) {
 export async function loadOptionalPayloads(p, chain, log) {
   log("preparing optional payloads");
 
-  const pldmgr = await mapElf("pldmgr_v0.6.3.elf", p, chain);
+  const pldmgr = await mapElf("pldmgr_v0.6.6.elf", p, chain);
 
-  await sendElf("pldmgr_v0.6.3.elf", pldmgr, p, chain);
-  log("pldmgr_v0.6.3.elf sent");
+  await sendElf("pldmgr_v0.6.6.elf", pldmgr, p, chain);
+  log("pldmgr_v0.6.6.elf sent");
 }
 
 function patchShellcode(blob, symbols) {
